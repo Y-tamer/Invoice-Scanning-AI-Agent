@@ -1,0 +1,30 @@
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Git and IDE
+.git/
+.idea/
+.vscode/
+
+# Frontend dependencies and build output
+web/node_modules/
+web/dist/
+
+# Local uploaded files and generated data
+storage/
+data/
+logs/
+
+# Evaluation datasets and temporary files
+evals/
+storage_test.txt
+storage_test_download.txt
