@@ -14,6 +14,12 @@ sys.path.insert(0, str(API_DIR))
 
 from app.services.invoice_extractor import extract_invoice_data_with_usage
 from evals.judge import judge_model
+from evals.evaluation_metrics import (
+    calculate_cost,
+    field_values_match,
+    normalize_field,
+    summarize_latency,
+)
 
 
 # Gemini 3.5 Flash-Lite standard paid pricing (USD per 1M tokens)
@@ -93,6 +99,7 @@ field_results = {
 total_latency = 0
 successful_extractions = 0
 extraction_failed = 0
+extraction_latencies = []
 
 total_input_tokens = 0
 total_output_tokens = 0
@@ -126,6 +133,7 @@ for index, invoice in enumerate(test_invoices, start=1):
         )
 
         latency = time.perf_counter() - start_time
+        extraction_latencies.append(latency)
 
         total_latency += latency
         successful_extractions += 1
@@ -164,7 +172,7 @@ for index, invoice in enumerate(test_invoices, start=1):
                 expected = Decimal(str(expected))
                 actual = Decimal(str(actual))
 
-            passed = expected == actual
+            passed = field_values_match(field, expected, actual)
 
             field_results[field]["total"] += 1
             total_fields += 1
@@ -211,6 +219,7 @@ average_latency = (
     total_latency / successful_extractions
     if successful_extractions else 0
 )
+latency_summary = summarize_latency(extraction_latencies)
 
 # Calculate extraction success rate
 extraction_success_rate = (
@@ -219,10 +228,13 @@ extraction_success_rate = (
 )
 
 # Calculate estimated extraction cost
-estimated_cost = (
-    (total_input_tokens / 1_000_000) * INPUT_TOKEN_PRICE
-    + (total_output_tokens / 1_000_000) * OUTPUT_TOKEN_PRICE
+cost_summary = calculate_cost(
+    total_input_tokens,
+    total_output_tokens,
+    INPUT_TOKEN_PRICE,
+    OUTPUT_TOKEN_PRICE,
 )
+estimated_cost = cost_summary["total_cost_usd"]
 
 # Calculate average hallucination support score
 average_hallucination_score = (
@@ -260,6 +272,8 @@ print(f"Extraction Success Rate: {extraction_success_rate:.2f}%")
 print("\n--- Latency ---")
 print(f"Total Extraction Time: {total_latency:.2f} seconds")
 print(f"Average Latency: {average_latency:.2f} seconds")
+print(f"P50 Latency: {latency_summary['p50_seconds']:.2f} seconds")
+print(f"P95 Latency: {latency_summary['p95_seconds']:.2f} seconds")
 
 print("\n--- Token Usage ---")
 print(f"Input Tokens: {total_input_tokens}")

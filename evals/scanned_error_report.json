@@ -1,0 +1,157 @@
+[
+  {
+    "dataset_index": 15,
+    "pdf": "pdf/invoice/0000/0000015_-00885.pdf",
+    "errors": {
+      "supplier_name": {
+        "expected": "Paris Vitre & Design SAS",
+        "actual": "Toitures du Soleil SARL"
+      }
+    },
+    "ocr_text": "——————————————————————————————,\nToitures du Soleil SARL Numéro de factu #00885\nAttention : Céline Perrin Date de factur 03/01/2018\n304 Allée de Brammfort ate de ce 25/12/2017 .\n69001 Lyon N®* de compt D032039\nkché 13/01/2018\nVotre Maxime Michel\n=\nLigne Description Quantité UoM Chacun Montant\n1 Unité de lucarne (Plate, Polycarbonate, 60x6Pcm) 07.01. 2018 2 pes 230,50 € 461,00 €\nToitures du Soveil SAR\n2 Barre d’espacement en aluminium (Warm Edge, 6mm. 3 4,50 € 311 40€\n| 3 Unité triple vitrage (Krypton, Isolation Premium) 2 376,00 € 752,00 €\nA Mastic d’étanchéité structural silicone (1200ml) 18 pes 28,50 € 513,00 €\n| 5 Pistolet 4 vitrage pneumatique (Location) 2j 39,00 € 78,00 €\n| 6 Frais de déplacement intervention d'urgence hors heures 1 visite 185,50 € 185,50 € |\nSous-total 2 300,90 €\nTVA 10% 46,10 €\nTVA 20 %/ 1 839,90 € 367,98 €\nTotal da 2 714,98 €\n—_\nDa dans les 10 jours suivant la date de facture\nVeuillez mentionner le numéro de facture sur le relevé de paiement\nMode de paiement\nBéneficiaire Paris Vitre & Design SAS\nBanque Banque Larkworth\nBAD FR91 3436 9476 4209 9282 5383 820\nBIC SWIFT 7 UIAFFRIQ\nJ\nee tit#lllebebdeewd4dwdwwel eee"
+  },
+  {
+    "dataset_index": 19,
+    "pdf": "pdf/invoice/0000/0000019_GRA-17-00637.pdf",
+    "errors": {
+      "total_amount": {
+        "expected": "1117.69",
+        "actual": null
+      }
+    },
+    "ocr_text": "“Tine 3 sn rh ms) Enron i lie set 0 Sat ft) ae\nj Granite State Roofing Co.\n650 Ossdell Place ;\n. :\nGRANITE STATE ROOFING CO. Manchester, NH 03101\nT +1905 555-0175\nEmail billing@granite-state-roofing.example\nwww. granite-state-roofing.example\nTyler Gallagher\n37 Caldbank Circle\nIndianapolis, IN 46201\n.\nr Invoice no GRA/17/00637 =\nInvoice Date March 14, 2017\nCustomer ID 86565\nPayment Due April 13, 2017 |\nContact Sarah Hill\n: INVOICE Invoice no. GRA/17/00637 |\n|\nSKU Item / Description ary Unit Price Total |\naS oe = .\nGR57891 Gutter Downspout (4x6 inch) 155m $15.50 $240.25 |\nGR76430 Roof Sealant (Polyurethane, Cartridge) * 16 pes $8.00 $128.00\nGR34902 \"Gutter Cleaning and Flush 442m $5.00 $221.00\nGR88234 Gutter Section (Aluminum, 3m) 23.2m $13.50 $313.20\nGR67271 a Box Vent (Gable End Vent) 6 pes $24.00 $144.00\nSubtotal $1,046.45\nSales Tax (8.63%) $71.24\nPayment due within 30 days\nPlease reference invoice number on remittance.\nThank you!\nKind regards “\nTrank Sultoan <a\nFrank Sullivan, President is\n."
+  },
+  {
+    "dataset_index": 22,
+    "pdf": "pdf/invoice/0000/0000022_16-0284.pdf",
+    "errors": {
+      "supplier_name": {
+        "expected": "PT Murni Geomatika Indonesia",
+        "actual": null
+      }
+    },
+    "ocr_text": "83 Hollinholt Avenue\nBandung 40115\nIndonesia\nTelp. +62 78 555 6819\nE info@mumi-geomatika.example\nFAKTUR 16-0284\nPelanggan Dikirim Ke No. faktu 16-0284\nSinabis Green Energy, Inc. Sinabis Green Energy, Inc. anger ‘ 2016-05-04\nPerhatian: Melissa Larsen Phoenix Solar Operations sgaRmyanac 0146-04-25\n2100 Solarbreeze Parkway Center ID Pelgng K49727\nAustin, TX 78741 4410 East Mesquite Sunray Drive pO Pelangeas PO-4527211514\nUnited States Phoenix, AZ 85040 Proyek SOL-AUS-15985\nKontar Putri Nugroho\nSKU Item / Deskripsi JML Harga Satuan Total (USD)\n(USD)\nOo MU21999 Pengambilan Sampel Tanah dan Pengujian Lab anges 294.900,00 5.072.280,00\nSub-total 5.072.280,00 i\nTotal USD 5.072.280,00\nPemutihan balik — pajak harus dilaporkan oleh penerima. Ww\nJatuh tempo saat diterima 5 t\nSilakan sebutkan nomor faktur dengan pembayaran Anda."
+  },
+  {
+    "dataset_index": 31,
+    "pdf": "pdf/invoice/0000/0000031_25-0678.pdf",
+    "errors": {
+      "supplier_name": {
+        "expected": "Mueller & Söhne Elektro- und Sanitärtechnik GmbH",
+        "actual": null
+      }
+    },
+    "ocr_text": "Fennbrookpfad 330 - 80335 Munich - Germany -\"Tel. +49 35 55506133 - Mail accounts@mueller-sanitaer.example\nSinabis Green Energy, Inc. Rechnungs-Nr. 25-0678\nAttn. Cody Bryant ‘ Belegdatum 08.09.2025\n2100 Solarbreeze Parkway Kd.-Nr c-15959\nAustin, TX 78741 . Ihr Zeichen PO-4548310982\nUNITED STATES Objekt RSC-AUS-24678\ng Fallig am 22.09.2025\ni RECHNUNG Rechnungs-Nr. 25-0678 :\neee\nLEISTUNG ANZAHL EINZELPREIS GESAMTPREIS\n(EUR) (EUR)\nGebihr fur Grinenergie-Standortreinigung iz 238,99 ‘ 238,99\n. Anschluss von Geraten (Geschirrspiler/Waschmaschine) 6 96,99 581,94\nobalh scapharteetat — € sebas\nAquaSeal PVC Bogen 110mm ACCOUNTS PAYABLE, 4,99 64,87\nStandard Anfahrtsgebuhr 14 SEP 202 1 90,99 90,99\nHydroJetting-Dienstleistung pro Leitung i 22,99 737,98\n= EcoTemp Thermostatkopf fur Heizkorper 8 32,99 263,92\nNettobetrag 1.978,69\nGesamt brutto 1.978,69 EUR\nSteuerfreie Ausfuhrlieferung. i vf\nZahlungsziel: 14 Tage netto .\nBitte geben Sie bei der Zahlung die Rechnungsnummer an. J\n¢ Bankverbindung Opes zips iO}\n| Bank .__ Gravisdale Kreditbank shies ee\n| IBAN DEOO 1904 2424 2212 6113 38 Bo ms td a\nBIC IIMODEG2 = x, ptt\nBea eee er ree marae\nie Scan & Pay\nFreundliche GriBe\nie Hans-Peter Mueller\nHans-Peter Mueller, Geschaftsfuhrer\nEN\nTel. +49 35 S550 6133 Mail accounts@ mueller-sanitaer.example www.mueller-sanitaer.example"
+  },
+  {
+    "dataset_index": 46,
+    "pdf": "pdf/invoice/0000/0000046_INV-2020-00736.pdf",
+    "errors": {
+      "supplier_name": {
+        "expected": "Lone Star Carpentry LLC",
+        "actual": null
+      },
+      "currency": {
+        "expected": "USD",
+        "actual": null
+      }
+    },
+    "ocr_text": "——————————————————\n257 Orrstone Drive, Suite 648 | Austin TX 78701 | T+1909555-0175 | E-mail service@lone-star-carpentry.example | www. lone-star-carpentry example\nInvoice # INV-2020-00736 INVOICE TO\nissue Date 2020-12-13 Sunshine State Hardware Distributors LLC\ni Date of Supply 2020-12-09 ©/0 Latoya Sullivan\nCustomer No. possess |= 4070 Aldengrove Parkway\nPayment Due 2021-01-27 Miami, FL 33132\nContact Siobhan Jenkins\nNO. DESCRIPTION OF GOODS / SERVICES Qty UNIT COST DISC. NET AMOUNT\n1 Lock Sets (Deadbolt, ANSI Grade 1) fi, < COUN BARE oe / $296.00\n2 Custom Kitchen Cabinet Installation punit, 4 $188.08007° 2% | $4,376.68\nsiristors\n3 Wood Waste Disposal Fee a ees $192.25\n4 Hinges (Soft-Close, Brass Plated) 21 pes $7.00 5% $139.65\ni 5 Decking Boards (Composite, Grey) 62.9 m? $44.00 $2,767.60\n6 Marine Grade Plywood (18mm, Birch) 64.7 m? $43.00 5% $2,642.99\n7 Ceiling Joist Reinforcement 59.2 m? $43.50 . $2,575.20\n8 Pine Softwood Studs (45x95mm, Kiln Dried) 325.4m $7.00 $2,277.80\natta ne th\nSubtotal 7 $15,268.17\nSales Tax (7%) $568.68\nGrand Total Ls = $15,836.85\nPayment due within 45 days\nBank Details\nBank . Ossby Bank & Trust |\nABA Routing # 037714886\nAccount # 008840364"
+  },
+  {
+    "dataset_index": 57,
+    "pdf": "pdf/invoice/0000/0000057_TAN-2024-1064.pdf",
+    "errors": {
+      "supplier_name": {
+        "expected": "Tanaka Kōbō K.K.",
+        "actual": "Tanaka KMbml K.K."
+      }
+    },
+    "ocr_text": "|\n~e ;\n;\n) =~ Tanaka KMbml K.K.\n| td\nas\nBILL Invoice No. TAN-2024-1064\n: BILLED TO\nSinabis Green Energy Japan K.K.\n: . Attention: Miyu Suzuki, Procurement\n: Sinabis Midori Tower 18F, 4-12-8 Hikarigaoka-dori,\nChiyoda-ku\n; Tokyo 100-0555\n‘ ACCOUNTS p\nTAN-2024-1064 25/01/2024 C-4733 PO-459927767181 SOL 0-23455 24/02/2024\nITEM CODE DETAILS QTY. UOM PRICE EXT. PRICE\n—2\n1 TA27646 Solar Panel Mounting Rail (Aluminum) 118.5 m ¥2,270 ¥268,995\n2 TA43309 Journeyman Roofer Hourly Rate 1h ¥13,680 ¥13,680\nNet Total ¥282,675\n. i Tax (10%) ¥28,268\nInvoice Total ¥310,943\n30 days net\nPlease reference invoice number on remittance\nThanks for your prompt payment. ‘\napproved MJ\nSes\nPhone +81 5 5550 8843 Email billing@tanaka-kobo. example www tanaka-kobo example\ngs"
+  },
+  {
+    "dataset_index": 63,
+    "pdf": "pdf/invoice/0000/0000063_PIN00803.pdf",
+    "errors": {
+      "currency": {
+        "expected": "USD",
+        "actual": null
+      }
+    },
+    "ocr_text": "Pinnacle Electrical Contractors inc. - 1370 Briarmarrow Avenue «Austin, TX 78741 PINNACLE ELEC\nT +1 289 555-0155 - Email info@pinnacle-electrical.example | www pinnacie-electrical.example\nBilled To Site Address Invoic’ # PINO0803\nSinabis Green Energy, Inc. Sinabis Green Energy, IMC. j.40 Dace July 20, 2017\nAttention: Reginald Zhang - Houston Wind & Sto Date of Supply July 20, 2017\n2100 Solarbreeze Parkway Office Aesysemer Np S121669\nAustin, TX 78741 1800 Bayou TABS ENTS PAY AE Er PO-4524046748\nSuite 600, Houston? BX 77002 20 1/2, SOL-PHX-17368\nSinabis Green Energy, |\n| PIBS694 Portable Generator Rental (Daily) | S day $119.99 $599.95 ,\n2 P126292 3-Phase 200A Main Distribution Board 1 unit $109.99 $109.99\nEnclosure\n; 3 Pi6157 Standard Travel Fee (Within |Skm) | crip $19.99 $19.99\n4 PI96010 Cable Lugs 25mm? Copper 30 pes $0.99 $29.70\nSubtotal $759.63\nSales Tax (6.25%) $8.73\nGrand Total $768.36\nPayable upon receipt =\nPlease reference invoice number on remittance. \"\nBank Details\nPayee Pinnacle Electrical Contractors Inc.\nBank Velgate Bank\nSoa Routing No 043302633 :\nee Account No. 367086936448\nple pay - RZ\nPunnacie Electrical Contractors Inc 370 Brarmarrow Avenue Austin, TX 7874! EIN $5-5247941\nz plot"
+  },
+  {
+    "dataset_index": 80,
+    "pdf": "pdf/invoice/0000/0000080_AUS-24-01021.pdf",
+    "errors": {
+      "invoice_number": {
+        "expected": "AUS/24/01021",
+        "actual": "AUS24401021"
+      },
+      "invoice_date": {
+        "expected": "1720310400000",
+        "actual": null
+      },
+      "currency": {
+        "expected": "AUD",
+        "actual": null
+      }
+    },
+    "ocr_text": "/] AussieFlow Pty Ltd\nAussieFlow\nInvoice Number AUS24401021 Sold To. ;\nSinabis Green Energy Australia Pty Ltd\n® Invoice date july 2024\nc/o Samuel Sinclair, Procurement\nAccount No. 10023966 Level 21, 88 Wattle Current Street\nYour Reference PO-4527 366885 Sydney NSW 2000\nSite / Project BLD-SYD-2258 ;\nDue Date 17 july 2024\nPrepared by Tamara Dimitrion\ne\n1 On site Implement. ation Visit 10 $1,517.00 $15,170.00\n2 Facility Maintenance Scheduler 77 $123.00 $9,471.00\n3 Custom Module Development % $377.00 $36,192 oa /\nTotal excl. tax $60,833.00\nGST (10 $6,083 oy\nTotal Due $66,916.30\nee\nWe appreciate your business. J .\nHow to Pay\nHalmoor Trust Bank\n16753961\n)\ntr ON77 :\nCost CL OO"
+  },
+  {
+    "dataset_index": 99,
+    "pdf": "pdf/invoice/0000/0000099_16-0585.pdf",
+    "errors": {
+      "supplier_name": {
+        "expected": "Sapporo Bōken Co., Ltd.",
+        "actual": "Tanaka Kousaten Co., Ltd."
+      }
+    },
+    "ocr_text": "fs T +81 2 5550 2376\nE-mail billing@boken-gear.example\n\\ www.boken-gear.example .\nRegistration No. T9752256428644\nTanaka Kousaten Co., Ltd. Inv. No. 16-0585 |\nMatsukaze-cho 316 Date 21/01/2016\nosaee 850-0001 Client No. C-74684 ts\nPayment Due 06/03/2016 |\nINVOICE Inv. No. 16-0585\nPart No. Service / Product Units Rate Line Total\nB032011 Rain Jacket Waterproof a ¥9,370 ¥159,290)\nSubtotal ¥159,290\nTax (8%) ¥12,743\nTOTAL ¥172,033 |.\nPayment due within 45 days\nInclude the invoice number as payment reference.\nThank you for choosing us.\nPayment Information\nAccount Holder Sapporo Boken Co., Ltd.\nBank Shiranami Bank\nBranch 759\nAccount type:\n. Account # 0481078\nae p.lofl\n;"
+  },
+  {
+    "dataset_index": 114,
+    "pdf": "pdf/invoice/0000/0000114_1910-853.pdf",
+    "errors": {
+      "supplier_name": {
+        "expected": "Feiyan Express Courier (Shenzhen) Co., Ltd.",
+        "actual": "Feiyan Express"
+      }
+    },
+    "ocr_text": "Feiyan Express\nUSCC 91945365MAT6678N13\nAnlan Water Treatment Chemicals (Nanjing) | invoice no. |. 1910-853 =\nCo., Ltd. _Invoice Date | 16/10/2019\nNo. 330 Ruixiang Road | Custo D 47431\nHigh-Tech Zone, Nanjing 640350 1 plekas Bay by | 30/10/2019\n1 shits Rop 2 | Jianguo Liu\n@ Hello, 5\nThank you for your order. We invoice as follows:\n# Item / Description : Fy QTY Unit Price : Disc. Total (CNY)\n(CNY)\n1 Express Cross-Border Pallet Freight 5 pallet 2,397.00 11,985.00\n2 Standard Pallet Freight (Domestic) 12 pallet 568.00 6,816.00\n3 Weekend Delivery Surcharge 10 trip 833.00 8,330.00\nlis NetTotal 27,131.00\nVAT (13%) J 3,527.03\nTotal CNY 30,658.03\n@ 14 days net\n. Include the invoice number as payment reference.\nThank you!\nRemittance Information ee\n; Ol rar sO]\nAccount Holder Feiyan Express Courier (Shenzhen) Co., Ltd. pt a eae\nBank Qinghaiwan Commercial Bank x a\nAccount # 7975 5686 3554 1762 281 eat Soke\n(pts o\n(Oy rt\nBest regards\njanjun BMabghed +0 ORN—\nFeiyan Express Courier (Shenzhen) Co., Ltd. No. 900 Cuiwei Road Green Energy Zone, Shenzhen 3002 4¢ Phone +86 21 5550 1836\nAc nt Holder F an Exg Cou Shenzhen) ¢ Lid. Bank Qinghaiwan Com: al Bank \\ unt #79) 686 3554 1762 28 USCC 91945365MAT6678N"
+  },
+  {
+    "dataset_index": 172,
+    "pdf": "pdf/invoice/0000/0000172_ECO00585.pdf",
+    "errors": {
+      "invoice_number": {
+        "expected": "ECO00585",
+        "actual": "ECO00S85"
+      }
+    },
+    "ocr_text": "f . 374 Brinley Parkway\nPortland, OR 97209\nEcot cle : ‘ Tel. +1957 555-0138\nE-mail billing@ecocycle-usa.example\n. www.ecocycle-usa.example\nInvoice co\nEeoCycle USA LLC 374 Brinley Parkway - Portland, OR 97209 2\nApex Precast Industries Inc. e a,\nc/o Jasmine Kowalski .\n3730 Cindercrest Loop\nChicago, IL 60641\nINVOICE # ISSUE DATE SERVICE DATE CUSTOMER NO. ECEIVERD YOUR CONTACT\nEcooosss 04/20/2026 04/13/2026 ST8660 Z 05/04/2026 Darius Collins\nHello, .\n: Thank you for your order. We invoice as follows: 5\nDESCRIPTION OF GOODS / SERVICES oo. QTY UNITCOST(USD) NETAMOUNT(USD)\nEES UED) ET AMOUNT (USD):\nRoofing Shingle Recycling Processing ot 46.75 420.75\nMedical Waste Incineration (Non-Infectious) 07.8 kg 4.85 862.33\n.\n. : Sub-total 1,283.08 i\nGrand Total USD 1,283.08\nDue within 14 days of invoice date\nInclude the invoice number as payment reference.\nAlate fee of 1.5% per month applies to overdue balances.\nThank you for your business!\n: Bank Details : .\nAccount Holder EcoCycle USA LLC\nBank i Halmarrow Savings Bank\n“ABA Routing # 058988809 — :\nAccount # 721338857035 . :\nSincerely x a\nEmily R. Vance\nEmily R. Vance, Managing Direcyor ;. 7-9 - =\nSnatched to GRAN\nBeotycle USA uc ei Siew Tel +1957 SSS. ous fenk Halmarrow Sovings Bank : Federal Tax ID 55-5050178\n374 Brinley Parkway E-mail billing @ecocycle-usa example ABA Routing # 058988809 Managing Directog Emily R. Vance\nPortland, OR 97209 www ecocyce-usa.example Account # 721328857035 .\nPage lof 2\n\n— o\n.\nEcoCycle USA LLC Invoice # ECO00S85 - 04/20/2026\nee ea Sr ec a ge ee ee\n.\n.\nmeee a sna on a eR ha a a 5 ae se sens oss Saeed ee sees eee te ee een le\nPlease detach and return this portion with your payment\nEcoCycle USA LLC .\nInvoice # —COO0Ss8S\n‘Customer No. CUST8660\nTotal Due 1,283.08\nAmount Enclosed\n.\n.\n.\n.\n.\n. .\n.\n.\n.\n. .\n\nee ee ee Se i RL a\nEcoCycle USA LLC Tel. +1957 555-0138 Bank Halmayrow Savings Bank Federal Tax ID $S-5050178\n374 Brinley Parkway : E-mail billing @ecocycle-usa.example ABA Routing # 058988809 Managing Director: Emily Vance\nPortland, OR 97209 wevow ecocydle-usa.example Account # 721328857035 .\n\na \\ Page 2 of 2"
+  },
+  {
+    "dataset_index": 179,
+    "pdf": "pdf/invoice/0000/0000179_-00330.pdf",
+    "errors": {
+      "invoice_number": {
+        "expected": "#00330",
+        "actual": "00330"
+      }
+    },
+    "ocr_text": "04 Allée de Brammt\n+ , Tal + ~\nTOITURES DU SOLEIL SARL yi\nk-m, lowe tut 1) example\nitu iLexample\nClaire Morel Invoice #00330\n36 Allée de Dunmarest 7 Issue Date 2021-07-14\n30000 Nimes Customer N D064602\nDue Date 2021-08-28 7\nJ Description of Goods / Services Qty Unit Cost _ Net Amount\nStandard 3-Tab Asphalt Shingles (Builder Grade) 323.1 €9.11 €2,943.44\nJourneyman Roofer Hourly Rate 7 €74.44 €521.08\nAttic Insulation Batts (Fiberglass, R-30) 120.1 €9.96 €1,196.20 M/,\nFull Roof Replacement (Asphalt Shingle) 143.1 €82.16 €11,757 W/\nDumpster Rental (20 Yard, | Week) 3 €357.44 €1,072.32\nMaster Roofer Hourly Rate i €86.39 €86.39\nRoof Sealant (Polyurethane, Cartridge) . ; 8 €12.88 €103.04 JV\nGutter Downspout (4x6 inch) 36 €15.00 €540.00\na Total excl. tax €18,219.57\nVAT (20%) €3,643.91 /\nNet 45\nInclude the invoice number as payment reference\n: Thank you for your business!\nBank Details co] ae io}\n: Bank Banque Halreach aes e\nIBAN FR87 6505 9303 7553 0770 6139 517 ee ae ey\nSWIFT EELAFRKR Rah a ty\n100 checked TJ\nI Ju Soleil SARL Je Bra 69001 \\ R2"
+  },
+  {
+    "dataset_index": 209,
+    "pdf": "pdf/invoice/0000/0000209_SAK210765.pdf",
+    "errors": {
+      "invoice_number": {
+        "expected": "SAK210765",
+        "actual": "SOL-TYO-20089"
+      }
+    },
+    "ocr_text": "5-11-20 Hoshinomori-dont\n. Tokyo 784-7297\n. Tel +813 5550 8250\nSAKURAI Ema bang shurahindustsal.co.examole\nmL TO y SAK210765\nSinabis Green Energy Japan K.K. voice Dat 24. November 2021\n. Attention: Manami Matsuda very Dat 14. November 2021\n.  Sinabis Midori Tower 18F, 4-12-8 Hikarigaoka-dori, Chiyoda-ku t «81774\nTokyo 100-0555 t ’ PO-4511807212\nSOL-TYO-20089\n. ate 4 December 2021\nPrepared Risa Saito\n]\n| WND-BRG-MAIN Main shaft bearing assembly, series MB-900 Ipes JPY 10,581,700 JPY 10,581,700\nSOL-COMB-12 Combiner box, 12 string inputs with surge S pes JPY 72,500 JPY 1,087,500\n| protection =\nSTO-PCS-100 Voltmere PCS-100 100 kW power conversion 2 pcs JPY 2,074,100 JPY 4,148,200 |\n; system \\\nSTO-MOD-S Cellaris 5 kWh battery module ; Specs RY 137,900 JPY 689,500\nWND-LUBE-Olt. —_ Synthetic gearbox oil, ISO VG 320 2717 PY 1,729 PY 4,697,693 ;\nWTR-SENSOR-TDS Conductivity/TDS probe with transmitter V7 pes PY 98,300 PY 1,671,100 | el\nf\nTotal excl. tax JPY 22,875,693\na = Consumption Tax (8%) JPY 846,536\nConsumption Tax (10%) / JPY\n. 12,293,993 PY 1,229,399\nTotal JPY 24,951,628\nNet 10\nPlease reference invoice ntimber on remittance.\nThank you!\nRemittance Information\nPa Sakurai industrial Co., Ltd.\nBank Tsukishiro Bank\nbea a4"
+  }
+]

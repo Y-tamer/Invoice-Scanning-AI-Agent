@@ -19,6 +19,13 @@ sys.path.insert(0, str(PROJECT_DIR / "api"))
 
 from app.services.invoice_extractor import extract_invoice_data_with_usage
 from evals.judge import judge_model
+from evals.evaluation_metrics import (
+    calculate_cost,
+    field_values_match,
+    normalize_currency,
+    normalize_supplier_name,
+    summarize_latency,
+)
 
 # -------------------- CONFIG --------------------
 
@@ -111,11 +118,11 @@ def normalize_date(value):
 
 def compare_fields(extracted, invoice):
     pairs = {
-        "supplier_name": (normalize_text(extracted.supplier_name), normalize_text(invoice.get("issuer"))),
-        "invoice_number": (normalize_text(extracted.invoice_number), normalize_text(invoice.get("number"))),
-        "invoice_date": (normalize_date(extracted.invoice_date), normalize_date(invoice.get("date"))),
-        "currency": (normalize_currency(extracted.currency), normalize_currency(invoice.get("currency"))),
-        "total_amount": (normalize_amount(extracted.total_amount), normalize_amount(invoice.get("total"))),
+        "supplier_name": (extracted.supplier_name, invoice.get("issuer")),
+        "invoice_number": (extracted.invoice_number, invoice.get("number")),
+        "invoice_date": (extracted.invoice_date, invoice.get("date")),
+        "currency": (extracted.currency, invoice.get("currency")),
+        "total_amount": (extracted.total_amount, invoice.get("total")),
     }
     return pairs
 
@@ -141,6 +148,8 @@ def main():
 
     missing_pdfs = ocr_failures = extraction_failures = 0
     ocr_seconds = gemini_seconds = 0.0
+    gemini_latencies = []
+    ocr_latencies = []
     successful_ocr = successful_extractions = 0
     input_tokens = output_tokens = total_tokens = 0
     hallucination_scores = []
@@ -164,7 +173,9 @@ def main():
         try:
             start = time.perf_counter()
             ocr_text = extract_ocr_text(pdf_path, invoice.get("lang", "en"))
-            ocr_seconds += time.perf_counter() - start
+            ocr_latency = time.perf_counter() - start
+            ocr_seconds += ocr_latency
+            ocr_latencies.append(ocr_latency)
             if not ocr_text:
                 raise ValueError("OCR returned empty text")
             successful_ocr += 1
@@ -177,7 +188,9 @@ def main():
         try:
             start = time.perf_counter()
             response = extract_invoice_data_with_usage(ocr_text)
-            gemini_seconds += time.perf_counter() - start
+            gemini_latency = time.perf_counter() - start
+            gemini_seconds += gemini_latency
+            gemini_latencies.append(gemini_latency)
             extracted = response["result"]
             successful_extractions += 1
 
@@ -197,7 +210,7 @@ def main():
             if expected is None:
                 continue
             evaluated[field] += 1
-            if actual == expected:
+            if field_values_match(field, expected, actual):
                 correct[field] += 1
             else:
                 invoice_errors[field] = {
@@ -234,15 +247,33 @@ def main():
     total_fields = sum(evaluated.values())
     total_correct = sum(correct.values())
     total_time = time.perf_counter() - total_start
-    input_cost = input_tokens / 1_000_000 * INPUT_PRICE_PER_MILLION
-    output_cost = output_tokens / 1_000_000 * OUTPUT_PRICE_PER_MILLION
+    cost_summary = calculate_cost(
+        input_tokens,
+        output_tokens,
+        INPUT_PRICE_PER_MILLION,
+        OUTPUT_PRICE_PER_MILLION,
+    )
+    input_cost = cost_summary["input_cost_usd"]
+    output_cost = cost_summary["output_cost_usd"]
+    ocr_latency_summary = summarize_latency(ocr_latencies)
+    gemini_latency_summary = summarize_latency(gemini_latencies)
 
     print("\n========== SCANNED EVALUATION ==========")
     print(f"Selected: {len(invoices)} | Missing PDFs: {missing_pdfs}")
     print(f"OCR success: {successful_ocr} | OCR failures: {ocr_failures}")
     print(f"Average OCR time: {ocr_seconds / successful_ocr:.2f}s" if successful_ocr else "Average OCR time: N/A")
+    print(
+        f"OCR P50/P95: {ocr_latency_summary['p50_seconds']:.2f}s / "
+        f"{ocr_latency_summary['p95_seconds']:.2f}s"
+        if successful_ocr else "OCR P50/P95: N/A"
+    )
     print(f"Gemini success: {successful_extractions} | Extraction failures: {extraction_failures}")
     print(f"Average Gemini time: {gemini_seconds / successful_extractions:.2f}s" if successful_extractions else "Average Gemini time: N/A")
+    print(
+        f"Gemini P50/P95: {gemini_latency_summary['p50_seconds']:.2f}s / "
+        f"{gemini_latency_summary['p95_seconds']:.2f}s"
+        if successful_extractions else "Gemini P50/P95: N/A"
+    )
 
     print("\nField accuracy:")
     for field in fields:
